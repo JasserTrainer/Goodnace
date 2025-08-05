@@ -1,0 +1,44 @@
+﻿
+@{
+
+    Layout = "_LayoutUser";
+}
+<div class="site-section">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12">
+                <h2 class="h3 mb-5 text-black">
+                    Create New Order and submit it to medonaite admin
+                </h2>
+            </div>
+
+            <div class="col-md-12">
+
+                <form action="CheckoutOrder" method="post" enctype="multipart/form-data">
+
+                    <div class="p-3 p-lg-5 border">
+                        <div class="form-group row">
+                            <div class="col-md-12">
+                                <label for="c_email" class="text-black">Order Title<span class="text-danger"></span></label>
+                                <input type="text" class="form-control" id="c_email" name="title" placeholder="" required>
+                            </div>
+                        </div> <div class="form-group row">
+                            <div class="col-md-12">
+                                <label for="c_email" class="text-black">Note<span class="text-danger"></span></label>
+                                <input type="text"   class="form-control" id="c_email" name="note" placeholder="">
+                            </div>
+                        </div>
+                        
+
+                        <div class="form-group row">
+                            <div class="col-lg-12">
+                                <input type="submit" class="btn btn-primary btn-lg btn-block" value="Make An Order">
+                            </div>
+                        </div>
+                    </div>
+                </form>
+            </div>
+
+        </div>
+    </div>
+</div>

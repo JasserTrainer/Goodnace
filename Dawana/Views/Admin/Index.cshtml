@@ -1,0 +1,46 @@
+﻿@model IEnumerable<Midonate.Models.ItemCategoryDTO>
+@{
+    Layout = "_LayoutAdmin";
+}
+<div class="container-fluid">
+    <div class="row">
+        <!-- Column -->
+        <div class="col-lg-12">
+            <div class="card">
+                <div class="card-body">
+                    <div class="table-responsive m-t-20 no-wrap">
+                        <table class="table vm no-th-brd pro-of-month">
+                            <thead>
+                                <tr>
+                                    <th>#</th>
+                                    <th>Image</th>
+                                    <th>Name</th>
+                                    <th>Category</th>
+                                    <th>QTN</th>
+
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var item in Model)
+                                {
+                                    <tr class="">
+                                        <td>@item.product.ItemId</td>
+                                        <td><span class="round"><img src="~/Uploads/@item.product.Image" alt="user" width="60" height="60"></span></td>
+                                        <td>
+                                            <h6>@item.product.Name</h6>
+                                        </td>
+                                        <td>@item.category.Name</td>
+                                        <td>@item.product.Qantity</td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Column -->
+        <!-- Column -->
+
+    </div>
+</div>
